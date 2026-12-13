@@ -15,9 +15,9 @@ Logo (white PNG), gold, dark background, the name "Ranks On Fire" and the taglin
 | `--ink` | `#F4EFE4` | Main text (17:1) |
 | `--ink-2` | `#B7AE9C` | Secondary text (8.6:1) |
 | `--leaf` | `#D4AF57` | Gold-leaf lettering, links, rules (9.6:1) |
-| `--gold` | `#735D1C` | Brand gold: primary button fill (white text 6.1:1) |
+| `--gold` | `#735D1C` | Deep brand gold (reserve) |
 
-Strategy: restrained. Black glass carries the page; gold is lettering, rules and the one primary button. No glows or gradient text.
+Strategy: restrained. Black glass carries the page; gold is lettering, rules and the primary buttons. No glows or gradient text.
 
 ## Type
 - **Lettering:** Big Shoulders Display 700/800/900, uppercase for section titles and sign lines. Gold lettering is flat, with no shade or glow.
@@ -28,7 +28,7 @@ Strategy: restrained. Black glass carries the page; gold is lettering, rules and
 - **Hero:** offer on the left; on the right a search demo panel (query, ranked results with "Your Business" first, an AI answer citing it), labelled as an example. Faint gold dot grid behind.
 - **Featured audit:** 1px `--leaf` border panel with the price in large gold lettering.
 - **Service cards:** 4-column grid (2 on tablet, 1 on phone), each with a line icon, title, one-line benefit and four included items; rows align with CSS subgrid.
-- **Buttons:** square. Primary is `--gold` fill with `--leaf` border, white text. Outline is a `--rule-2` border that turns gold on hover.
+- **Buttons:** square. Primary is `--leaf` (#D4AF57) fill with `--glass` text (9.6:1), hover `--leaf-hi`. Outline is a `--rule-2` border that turns gold on hover.
 - **Ledger / index lists:** content set in rows between `--rule-2` hairlines, never card grids.
 - **Clients:** two rows of lettered name plates scrolling in opposite directions, pausing on hover.
 

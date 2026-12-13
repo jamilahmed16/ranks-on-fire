@@ -66,8 +66,8 @@ h1, h2, h3 { font-family: var(--font-sign); font-weight: 800; color: var(--ink);
   transition: background-color .2s var(--ease-out), border-color .2s var(--ease-out), color .2s, transform .2s var(--ease-out);
 }
 .btn:active { transform: translateY(1px); }
-.btn-primary { background: var(--gold); color: #fff; border-color: var(--leaf); }
-.btn-primary:hover { background: var(--gold-h); color: #fff; }
+.btn-primary { background: var(--leaf); color: var(--glass); border-color: var(--leaf); }
+.btn-primary:hover { background: var(--leaf-hi); border-color: var(--leaf-hi); color: var(--glass); }
 .btn-outline { background: transparent; color: var(--ink); border-color: var(--rule-2); }
 .btn-outline:hover { border-color: var(--leaf); color: var(--leaf); }
 .btn-block { display: block; width: 100%; }
