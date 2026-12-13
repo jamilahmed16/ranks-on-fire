@@ -29,6 +29,10 @@ Then open http://localhost:8000.
 Tokens match the live ranksonfire.com brand CSS: Black Ops One (display), Inter (body), Fira Code (labels);
 gold `#735D1C` / `#A8892E` on `#0A0A0A`; square buttons with gold glow; 1px-gap grids.
 
+## Design QA
+The [Impeccable](https://github.com/pbakaus/impeccable) skill (Apache-2.0) is installed in `.claude/skills/impeccable`.
+Run `/impeccable audit` or `/impeccable polish` on a page before shipping it.
+
 ## Tracking
 Set `GTM_ID` (or `GA4_ID`) and `META_PIXEL_ID` in `assets/js/tracking.js`. Elements with
 `data-track="name"` send a click event to GTM/GA4 and a Meta `Contact` / `InitiateCheckout` event.
