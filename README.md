@@ -13,7 +13,7 @@ Static HTML/CSS/JS rebuild of [ranksonfire.com](https://ranksonfire.com), built 
 index.html          Homepage
 assets/css/style.css Design system + components
 assets/js/main.js    Nav, dropdown, scroll reveal (no dependencies)
-assets/img/          Logo mark
+assets/js/tracking.js GA4 / GTM / Google Ads + Meta Pixel loader (fill IDs in CONFIG)
 robots.txt           Allows search + AI crawlers
 llms.txt             Plain-language summary for LLMs
 sitemap.xml          Sitemap (extend as pages are added)
@@ -24,6 +24,14 @@ sitemap.xml          Sitemap (extend as pages are added)
 python3 -m http.server 8000
 ```
 Then open http://localhost:8000.
+
+## Design system
+Tokens match the live ranksonfire.com brand CSS: Black Ops One (display), Inter (body), Fira Code (labels);
+gold `#735D1C` / `#A8892E` on `#0A0A0A`; square buttons with gold glow; 1px-gap grids.
+
+## Tracking
+Set `GTM_ID` (or `GA4_ID`) and `META_PIXEL_ID` in `assets/js/tracking.js`. Elements with
+`data-track="name"` send a click event to GTM/GA4 and a Meta `Contact` / `InitiateCheckout` event.
 
 ## SEO / AEO / GEO built in
 - Semantic HTML5 landmarks, one `h1`, logical heading order
