@@ -26,8 +26,8 @@ python3 -m http.server 8000
 Then open http://localhost:8000.
 
 ## Design system
-Tokens match the live ranksonfire.com brand CSS: Black Ops One (display), Inter (body), Fira Code (labels);
-gold `#735D1C` / `#A8892E` on `#0A0A0A`; square buttons with gold glow; 1px-gap grids.
+See `DESIGN.md`. Direction: "Gold-leaf sign" (gilded shop-window lettering). Big Shoulders Display for lettering,
+Hanken Grotesk for text; gold leaf `#D4AF57` and brand gold `#735D1C` on black glass `#0B0A08`.
 
 ## Design QA
 The [Impeccable](https://github.com/pbakaus/impeccable) skill (Apache-2.0) is installed in `.claude/skills/impeccable`.
